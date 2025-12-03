@@ -1,0 +1,185 @@
+/* Fuente Bold */
+@font-face {
+    font-family: 'Figtree';
+    src: url('fonts/Figtree-VariableFont_wght.ttf') format('truetype');
+    font-weight: 700;  /* Negrita */
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Figtree';
+    src: url('fonts/Figtree-Italic-VariableFont_wght.ttf') format('truetype');
+    font-weight: 400;  /* Negrita */
+    font-style: italic;
+}
+
+body{
+    margin:0;
+    padding: 0;
+    background-color: #F4D04E;
+    height: 100vh;           /* Ocupa toda la pantalla */
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center;     /* Centra verticalmente */
+}
+
+
+.container{
+    display: flex;
+    align-items: flex-start; /* alinea todo a la izquierda */
+    flex-direction: column;
+    width: 384px;
+    height: 522px;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid #111111;
+    box-shadow: 10px 10px 0px #111111;
+
+}
+
+.image-container {
+   margin-top:  20px;
+   margin-bottom:  10px;
+   margin-left: 25px;
+
+}
+
+.image-container img {
+    border-radius: 10px;
+}
+
+.info-container{
+    display: flex;
+    flex-direction: column;
+    padding: 5px 30px;
+}
+
+.article-category{
+    background-color: #F4D04E;
+    border-radius: 4px;
+    width: 82px;
+     height: 29px;
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center;     /* Centra verticalmente */
+}
+
+.article-category p{
+    font-weight: bold;
+    font-size: 14px;
+    font-family: 'Figtree',sans-serif;
+
+}
+
+.article-date p{
+    font-size: 14px;
+    font-family: 'Figtree', sans-serif;
+    font-weight: 400; /* regular */
+    font-style: italic;
+}
+
+
+
+.article-title h2{
+     font-weight: bold;
+    font-size: 24px;
+    font-family: 'Figtree',sans-serif;
+}
+
+.article-paragraph p{
+    margin-top:0px !important;
+    color: #6B6B6B;
+    font-size: 16px;
+    font-family: 'Figtree',sans-serif;
+   font-weight: 400; /* regular */
+    font-style: italic;
+}
+
+.article-autor{
+    flex-direction: row;
+    display: flex;
+    gap: 10px;
+    align-items: center;             /* Centrar verticalmente ícono y texto */
+    justify-content: space-between;  /* Texto a la izquierda, número a la derecha */
+    margin-left: 20px;
+}
+
+.article-autor img{
+    width: 32px;
+    height: 32px;
+}
+
+.article-autor p{
+    font-weight: bold;
+    align-items: center;
+    font-size: 14px;
+    font-family: 'Figtree',sans-serif;
+}
+
+
+
+
+
+
+
+
+
+
+/* Media query para móvil */
+@media (max-width: 480px) {
+
+  .container {
+      width: 90%;          /* Ocupa casi toda la pantalla */
+      height: auto;        /* Ajusta la altura al contenido */
+      padding: 15px;       /* Más cómodo en móvil */
+      box-shadow: 5px 5px 0px #111111; /* Sombra más ligera */
+  }
+
+  .image-container {
+      margin-left: 0;
+      margin-top: 10px;
+      margin-bottom: 10px;
+  }
+
+  .image-container img {
+      width: 100%;        /* Imagen responsiva */
+      height: auto;
+  }
+
+  .info-container {
+      padding: 5px 10px;  /* Menos padding en móvil */
+  }
+
+  .article-category {
+      width: 70px;        /* Ajusta ancho del badge */
+      height: 25px;
+      font-size: 12px;
+  }
+
+  .article-date p {
+      font-size: 12px;
+  }
+
+  .article-title h2 {
+      font-size: 20px;    /* Más pequeño en móvil */
+  }
+
+  .article-paragraph p {
+      font-size: 14px;
+  }
+
+  .article-autor {
+      margin-left: 0;     /* Quita margen extra en móvil */
+      gap: 8px;
+  }
+
+  .article-autor img {
+      width: 28px;
+      height: 28px;
+  }
+
+  .article-autor p {
+      font-size: 12px;
+  }
+
+}
